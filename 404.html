@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page not found</title>
+<meta name="robots" content="noindex">
+<script>
+  // Old Isola links: /isola/... moved to /dokutsu/...
+  if (location.pathname === "/isola" || location.pathname.startsWith("/isola/")) {
+    location.replace("/dokutsu/" + location.pathname.replace(/^\/isola\/?/, "") + location.search + location.hash)
+  }
+</script>
+</head>
+<body>
+<p>Page not found. Looking for Dōkutsu (formerly Isola)? <a href="https://kav-sw19.github.io/dokutsu/">kav-sw19.github.io/dokutsu</a></p>
+</body>
+</html>
